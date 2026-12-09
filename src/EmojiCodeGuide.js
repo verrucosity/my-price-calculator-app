@@ -45,6 +45,7 @@ const EmojiCodeGuide = () => {
             { emoji: '🛏️', name: 'Bed', description: 'Indoor job (Inside home or business).' }
         ],
         'Holiday & Seasonal': [
+            { emoji: '🍂', name: 'Fallen Leaf', description: 'Cut greens.' },
             { emoji: '🎄', name: 'Christmas Tree', description: 'Full service (setup, stand, design).' },
             { emoji: '🎀', name: 'Décor & Ribbons', description: 'Custom bows and finishing touches.' },
             { emoji: '💡', name: 'Lighting', description: 'Installation and bulb troubleshooting.' },
@@ -54,6 +55,7 @@ const EmojiCodeGuide = () => {
             { emoji: '🪚', name: 'Saw', description: 'Wood work.' }
         ],
         'Billing': [
+            { emoji: '🎁', name: 'Premium Dating Surcharge', description: 'Clients who paid the 15% Premium Dating Surcharge.' },
             { emoji: '✅', name: 'Green Check Mark', description: 'Job or task is done; though the work might be complete, it might still need to be billed (🏛️ AR account) or Paid (💰 cash, check or credit card).' },
             { emoji: '💰', name: 'Money Bag', description: 'Paid.' },
             { emoji: '💵', name: 'Cash', description: 'Deposit received for order.' },
